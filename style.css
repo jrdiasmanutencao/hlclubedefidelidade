@@ -1,0 +1,24 @@
+:root{--bg:#faf8f3;--card:#fff;--ink:#111;--mute:#6d6a62;--main:#111;--bt:#d4af37;--gold:#d4af37;--off:#e3ddcc;--line:#e8e3d6}
+@media(prefers-color-scheme:dark){:root{--bg:#0b0b0b;--card:#161616;--ink:#f5f1e6;--mute:#a39e8e;--main:#d4af37;--bt:#111;--off:#333;--line:#2a2a2a}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:520px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+input,select,button{font:inherit;width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin:4px 0}
+button{background:var(--main);color:var(--bt);border:0;font-weight:600;cursor:pointer}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px Georgia,serif;letter-spacing:.5px}.brand span{background:#111;color:#d4af37;border:2px solid #d4af37;border-radius:8px;padding:2px 8px}
+button.ghost{background:transparent;color:var(--main);border:1px solid var(--main)}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top button{width:auto;padding:8px 12px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:12px 0}.tabs button{width:auto;white-space:nowrap;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.tabs button.on{background:var(--main);color:var(--bt)}
+.stars{display:flex;gap:4px;justify-content:center;margin:8px 0}
+.star{position:relative;font-size:48px;line-height:1;color:var(--off)}
+.star i{position:absolute;left:0;top:0;overflow:hidden;color:var(--gold);font-style:normal;white-space:nowrap}
+.big{text-align:center;color:var(--mute)}.big b{color:var(--ink);font-size:20px}
+.li{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}.li:last-child{border:0}
+.mute{color:var(--mute);font-size:14px}.err{color:#c0392b}
+.tag{background:var(--gold);color:#222;border-radius:8px;padding:2px 8px;font-size:13px;font-weight:600}
+.me{font-weight:700}
